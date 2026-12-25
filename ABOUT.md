@@ -12,7 +12,7 @@
 
 ## 🚀 Проекты
 
-### [HackicLab](https://github.com/SLEP-KOMP/HackicLab)
+### [HackicLab](https://github.com/slep-komp-labs/HackicLab)
 **Графический инструмент на PySide6 для подготовки EFI-конфигураций Hackintosh на Windows.**
 
 - Сбор информации об аппаратной конфигурации компьютера (включая Wi-Fi и Bluetooth).
@@ -22,7 +22,7 @@
 - Анализ EFI, запись EFI на USB и подготовка macOS Recovery.
 - Интерфейс на русском и английском языках.
 
-[Исходный код](https://github.com/SLEP-KOMP/HackicLab) · [Релизы](https://github.com/SLEP-KOMP/HackicLab/releases)
+[Исходный код](https://github.com/slep-komp-labs/HackicLab) · [Релизы](https://github.com/slep-komp-labs/HackicLab/releases)
 
 ---
 
